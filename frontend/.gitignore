@@ -1,0 +1,11 @@
+node_modules
+.svelte-kit
+dist
+build
+src-tauri/target
+src-tauri/gen
+test-results
+playwright-report
+view-screenshots
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*

@@ -1,0 +1,77 @@
+{
+  "version": 5,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 30
+  },
+  "configurePresets": [
+    {
+      "name": "Basic",
+      "hidden": true,
+      "displayName": "Base configuration",
+      "description": "Base configuration that can be inherited from",
+      "binaryDir": "./cmake/generated/build",
+      "generator": "Ninja",
+      "cacheVariables": {
+        "ENABLE_ASAN": "OFF",
+        "CMAKE_EXPORT_COMPILE_COMMANDS": "ON",
+        "CMAKE_SUPPRESS_DEVELOPER_WARNINGS": "TRUE",
+        "CMAKE_MESSAGE_LOG_LEVEL": "STATUS",
+        "CMAKE_POLICY_VERSION_MINIMUM": "3.5"
+      },
+      "warnings": {
+        "dev": false,
+        "deprecated": false
+      }
+    },
+    {
+      "name": "Debug",
+      "inherits": "Basic",
+      "displayName": "Debug configuration",
+      "description": "Debug configuration",
+      "binaryDir": "./cmake/generated/build/Debug",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug"
+      }
+    },
+    {
+      "name": "Release",
+      "inherits": "Basic",
+      "displayName": "Release configuration",
+      "description": "Release configuration",
+      "binaryDir": "./cmake/generated/build/Release",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release"
+      }
+    },
+    {
+      "name": "Asan",
+      "inherits": "Basic",
+      "displayName": "AddressSanitizer configuration",
+      "description": "Release build with AddressSanitizer and UndefinedBehaviorSanitizer",
+      "binaryDir": "./cmake/generated/build/Asan",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_C_FLAGS": "-g",
+        "CMAKE_CXX_FLAGS": "-g",
+        "ENABLE_ASAN": "ON",
+        "ENABLE_UBSAN": "ON",
+        "THREEMFV_RUNTIME_OUTPUT_DIR": "${sourceDir}/cmake/generated/bin/asan"
+      }
+    },
+    {
+      "name": "Tsan",
+      "inherits": "Basic",
+      "displayName": "ThreadSanitizer configuration",
+      "description": "Release build with ThreadSanitizer",
+      "binaryDir": "./cmake/generated/build/Tsan",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_C_FLAGS": "-g",
+        "CMAKE_CXX_FLAGS": "-g",
+        "ENABLE_TSAN": "ON",
+        "THREEMFV_RUNTIME_OUTPUT_DIR": "${sourceDir}/cmake/generated/bin/tsan"
+      }
+    }
+  ]
+}

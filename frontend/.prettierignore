@@ -1,0 +1,5 @@
+src/lib/generated/
+src-tauri/legal/
+package-lock.json
+src-tauri/target/
+src-tauri/gen/

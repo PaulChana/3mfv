@@ -1,0 +1,9 @@
+pub mod contact;
+pub mod file_manager;
+pub mod file_operations;
+pub mod library;
+pub mod menu;
+pub mod model;
+pub mod notices;
+pub mod thumbnails;
+pub mod version;

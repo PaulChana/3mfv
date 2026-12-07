@@ -1,0 +1,103 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run 3mfv (Debug)",
+            "type": "node",
+            "request": "launch",
+            "runtimeExecutable": "npm",
+            "runtimeArgs": [
+                "run",
+                "tauri"
+            ],
+            "cwd": "${workspaceFolder}/frontend",
+            "console": "integratedTerminal",
+            "autoAttachChildProcesses": false
+        },
+        {
+            "name": "Run 3mfv (Release)",
+            "type": "node",
+            "request": "launch",
+            "runtimeExecutable": "npm",
+            "runtimeArgs": [
+                "run",
+                "tauri:release"
+            ],
+            "cwd": "${workspaceFolder}/frontend",
+            "console": "integratedTerminal",
+            "autoAttachChildProcesses": false
+        },
+        {
+            "name": "Debug 3mfv",
+            "type": "lldb",
+            "request": "launch",
+            "program": "${workspaceFolder}/frontend/src-tauri/target/debug/3mfv",
+            "cwd": "${workspaceFolder}/frontend",
+            "preLaunchTask": "build-3mfv-debug",
+            "args": [],
+            "env": {
+                "RUST_LOG": "debug"
+            }
+        },
+        {
+            "name": "Debug 3mfv (Release)",
+            "type": "lldb",
+            "request": "launch",
+            "program": "${workspaceFolder}/frontend/src-tauri/target/release/3mfv",
+            "cwd": "${workspaceFolder}/frontend",
+            "preLaunchTask": "build-3mfv-release",
+            "args": [],
+            "env": {
+                "RUST_LOG": "debug"
+            }
+        },
+        {
+            "name": "Run tests",
+            "type": "node",
+            "request": "launch",
+            "runtimeExecutable": "npm",
+            "runtimeArgs": [
+                "run",
+                "test:all"
+            ],
+            "cwd": "${workspaceFolder}/frontend",
+            "console": "integratedTerminal",
+            "autoAttachChildProcesses": false
+        },
+        {
+            "name": "Run tests (components)",
+            "type": "node",
+            "request": "launch",
+            "runtimeExecutable": "npm",
+            "runtimeArgs": [
+                "run",
+                "test:components"
+            ],
+            "cwd": "${workspaceFolder}/frontend",
+            "console": "integratedTerminal",
+            "autoAttachChildProcesses": false
+        },
+        {
+            "name": "Run tests (unit)",
+            "type": "node",
+            "request": "launch",
+            "runtimeExecutable": "npm",
+            "runtimeArgs": [
+                "run",
+                "test:unit"
+            ],
+            "cwd": "${workspaceFolder}/frontend",
+            "console": "integratedTerminal",
+            "autoAttachChildProcesses": false
+        },
+        {
+            "name": "Debug C++ tests",
+            "type": "lldb",
+            "request": "launch",
+            "program": "${workspaceFolder}/cmake/generated/bin/3mfv-tests",
+            "cwd": "${workspaceFolder}",
+            "preLaunchTask": "build-cpp-tests",
+            "args": []
+        }
+    ]
+}
