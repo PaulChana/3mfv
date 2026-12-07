@@ -131,7 +131,7 @@ lint-frontend:
     cd {{frontend_dir}} && npm run lint
 
 # Lint Rust code
-lint-rust:
+lint-rust: (build "Debug")
     cd {{tauri_dir}} && cargo fmt --check
     cd {{tauri_dir}} && cargo clippy --all-targets -- -D warnings
 
