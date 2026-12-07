@@ -15,9 +15,9 @@ jobs:
     runs-on: macos-26
     timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: 22
           cache: npm
@@ -35,10 +35,14 @@ jobs:
         with:
           tool: cargo-about
 
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
       - name: Install tools
         run: |
           brew install just ninja clang-format
-          pipx install cmakelang
+          python -m pip install cmakelang
 
       - name: Install frontend dependencies
         run: npm ci
