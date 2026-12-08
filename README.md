@@ -8,6 +8,8 @@
 
 macOS 14 or later · MIT licensed
 
+<img src="release/notes/1.0.0/plates-dark.png" alt="3mfv showing every plate of a Bambu Studio project, with the folder tree and thumbnails in the sidebar" width="880">
+
 </div>
 
 ---
@@ -31,6 +33,14 @@ sidebar tree with a thumbnail beside it, and shows the plates of the selected fi
 - **Right-click** to rename, move to the Trash, reveal in Finder or open in Bambu Studio.
 - **Quick Look.** Finder shows 3MF files with a picture of the model, and pressing Space shows every plate in 3D.
 - Light and dark themes, and nine languages.
+
+<p align="center">
+  <img src="release/notes/1.0.0/library-light.png" alt="3mfv in the light theme, with a nested folder tree and a single model in the 3D view" width="820">
+</p>
+
+<p align="center">
+  <img src="release/notes/1.0.0/finder-thumbnails.png" alt="A Finder window where every 3MF file shows a thumbnail of its model" width="600">
+</p>
 
 ## Building
 
