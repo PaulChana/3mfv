@@ -42,6 +42,22 @@ sidebar tree with a thumbnail beside it, and shows the plates of the selected fi
   <img src="release/notes/1.0.0/finder-thumbnails.png" alt="A Finder window where every 3MF file shows a thumbnail of its model" width="600">
 </p>
 
+## Install
+
+With [Homebrew](https://brew.sh):
+
+```sh
+brew install --cask paulchana/tap/3mfv
+```
+
+Or by hand:
+
+1. Download `3mfv-<version>.dmg` from the [latest release](https://github.com/PaulChana/3mfv/releases/latest).
+2. Open it and drag **3mfv** into **Applications**.
+3. Open the app once, so Finder picks up the Quick Look thumbnails and previews.
+
+3mfv needs an Apple silicon Mac with macOS 14 or later.
+
 ## Building
 
 You need Xcode, [just](https://github.com/casey/just), CMake, Ninja, Node 22 and Rust.
